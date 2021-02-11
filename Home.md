@@ -1,0 +1,3 @@
+Bienvenue sur le wiki Arduino-Machine-A-Etats ;-)
+
+Si vous démarré avec la communication série sous Arduino et que vous voulez égalment vous mettre au langage Python, on va essayer de vous guider pas à pas...
